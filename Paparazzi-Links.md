@@ -9,3 +9,6 @@
 
 [Flightplan Simulator](http://wiki.paparazziuav.org/wiki/Simulation)
 Flightplan sollte erst simuliert werden.
+
+[Bebop Opencv](https://github.com/tudelft/opencv_bebop)
+weiß noch nicht 100% was das ist - sieht aber intressant aus
